@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1.0">
+  <title>WSMarketing Ebooks | Apple Tech</title>
+  <meta name="description" content="Apprenez le marketing digital et développez vos revenus grâce à nos eBooks exclusifs.">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- HEADER -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#" class="brand">WSMarketing Ebooks</a>
+      <nav class="nav" id="nav">
+        <a href="#accueil">Accueil</a>
+        <a href="#ebooks">Nos eBooks</a>
+        <a href="#about">À propos</a>
+        <a href="#temoignages">Témoignages</a>
+        <a href="#contact" class="cta">Contact</a>
+      </nav>
+      <button id="menuToggle" class="menu-toggle">☰</button>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section id="accueil" class="hero">
+    <video autoplay muted loop playsinline class="hero-video">
+      <source src="https://videos.pexels.com/video-files/3184298/3184298-hd_1280_720_30fps.mp4" type="video/mp4">
+    </video>
+    <div class="hero-overlay"></div>
+    <div class="container hero-content">
+      <h1>Apprenez le marketing digital<br>et développez vos revenus grâce à nos eBooks exclusifs.</h1>
+      <a href="#ebooks" class="btn primary">Découvrir nos eBooks</a>
+    </div>
+  </section>
+
+  <!-- NOS EBOOKS -->
+  <section id="ebooks" class="section container">
+    <h2>Nos eBooks populaires</h2>
+    <div class="ebooks-grid">
+      <article class="ebook-card">
+        <img src="https://images.unsplash.com/photo-1581090700227-1e37b190418e?w=800" alt="Couverture Apple Tech">
+        <h3>Apple Tech</h3>
+        <p>Découvrez comment les stratégies d’Apple peuvent inspirer votre réussite en marketing digital. Un guide clair, précis et inspirant.</p>
+        <a href="#apple-tech" class="btn">Acheter</a>
+      </article>
+      <article class="ebook-card">
+        <img src="https://images.unsplash.com/photo-1521790797524-b2497295b8a0?w=800" alt="Couverture Marketing Pro">
+        <h3>Marketing Pro</h3>
+        <p>Les clés pour construire une marque solide et booster vos ventes avec des stratégies simples mais efficaces.</p>
+        <a href="#apple-tech" class="btn">Acheter</a>
+      </article>
+    </div>
+  </section>
+
+  <!-- PAGE DE VENTE -->
+  <section id="apple-tech" class="section alt container">
+    <h2>Apple Tech — l’eBook qui révèle les secrets du succès</h2>
+    <div class="ebook-detail">
+      <img src="https://images.unsplash.com/photo-1593642533144-3d62bd3d0b8c?w=800" alt="Apple Tech eBook">
+      <div class="ebook-info">
+        <p><strong>Apple Tech</strong> explore comment les principes d’innovation, de design et de marketing d’Apple peuvent transformer votre approche du digital.  
+        Apprenez à construire une marque puissante, à vendre avec émotion et à fidéliser vos clients grâce à une stratégie inspirée des géants de la tech.</p>
+        <ul>
+          <li>📘 Format : PDF – Lecture facile sur tous les appareils</li>
+          <li>🕒 Durée de lecture : ≈ 2 heures</li>
+          <li>💡 Niveau : Débutant à intermédiaire</li>
+        </ul>
+        <a href="#" class="btn primary">Acheter maintenant</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- À PROPOS -->
+  <section id="about" class="section container">
+    <h2>À propos de WSMarketing Ebooks</h2>
+    <p>WSMarketing Ebooks est une plateforme dédiée à la formation digitale.  
+    Notre mission : rendre l’apprentissage accessible à tous grâce à des eBooks clairs, illustrés et concrets.  
+    Que vous soyez entrepreneur, créateur de contenu ou étudiant, nos guides sont faits pour vous.</p>
+  </section>
+
+  <!-- TÉMOIGNAGES -->
+  <section id="temoignages" class="section alt container">
+    <h2>Ils ont appris avec nous</h2>
+    <div class="testimonials">
+      <blockquote>“Apple Tech m’a ouvert les yeux sur les vraies stratégies derrière les marques à succès.” — <strong>Sophie L.</strong></blockquote>
+      <blockquote>“Simple, clair et motivant ! J’ai enfin compris comment lancer ma marque en ligne.” — <strong>Karim D.</strong></blockquote>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="section container">
+    <h2>Contact</h2>
+    <form id="contactForm" action="https://formspree.io/f/yourformid" method="POST">
+      <label>Nom<input type="text" name="name" required></label>
+      <label>Email<input type="email" name="email" required></label>
+      <label>Message<textarea name="message" rows="4" required></textarea></label>
+      <button type="submit" class="btn primary">Envoyer</button>
+      <p id="formStatus" class="form-status"></p>
+    </form>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container">
+      <p>© <span id="year"></span> WSMarketing Ebooks – Tous droits réservés.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
+:root {
+  --primary: #0066ff;
+  --accent: #00bcd4;
+  --bg: #f9fafc;
+  --text: #111827;
+  --radius: 12px;
+  font-family: 'Inter', sans-serif;
+}
+
+body { margin:0; color:var(--text); background:var(--bg); line-height:1.6; }
+
+.container { max-width:1100px; margin:auto; padding:1rem; }
+
+header.site-header { background:white; box-shadow:0 2px 10px rgba(0,0,0,0.05); position:sticky; top:0; z-index:50; }
+.header-inner { display:flex; justify-content:space-between; align-items:center; }
+.brand { font-weight:700; color:var(--primary); text-decoration:none; }
+.nav { display:flex; gap:1rem; }
+.nav a { text-decoration:none; color:#333; }
+.nav a.cta { background:var(--primary); color:white; padding:0.4rem 0.8rem; border-radius:8px; }
+.menu-toggle { display:none; border:none; background:transparent; font-size:1.5rem; }
+
+.hero { position:relative; height:90vh; color:white; display:flex; align-items:center; justify-content:center; text-align:center; }
+.hero-video { position:absolute; top:0; left:0; width:100%; height:100%; object-fit:cover; z-index:-2; }
+.hero-overlay { position:absolute; top:0; left:0; width:100%; height:100%; background:rgba(0,0,0,0.45); z-index:-1; }
+.hero-content h1 { font-size:clamp(1.5rem,3vw,2.5rem); margin-bottom:1rem; }
+.btn { display:inline-block; padding:0.6rem 1rem; border-radius:var(--radius); text-decoration:none; background:white; color:var(--primary); }
+.btn.primary { background:var(--accent); color:white; }
+
+.section { padding:3rem 0; }
+.section.alt { background:white; }
+h2 { text-align:center; margin-bottom:1.5rem; }
+
+.ebooks-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(250px,1fr)); gap:1.5rem; }
+.ebook-card { background:white; border-radius:var(--radius); box-shadow:0 4px 15px rgba(0,0,0,0.05); padding:1rem; text-align:center; }
+.ebook-card img { width:100%; border-radius:var(--radius); }
+
+.ebook-detail { display:flex; flex-wrap:wrap; gap:2rem; align-items:center; }
+.ebook-detail img { width:300px; border-radius:var(--radius); box-shadow:0 8px 20px rgba(0,0,0,0.1); }
+.ebook-info { flex:1; }
+
+.testimonials blockquote { background:white; padding:1rem; border-left:4px solid var(--accent); border-radius:var(--radius); margin:1rem 0; }
+
+.contact-form { display:grid; gap:0.8rem; max-width:600px; margin:auto; }
+.contact-form input, .contact-form textarea { width:100%; padding:0.6rem; border:1px solid #ddd; border-radius:8px; }
+
+.site-footer { text-align:center; padding:1.5rem; color:#555; font-size:0.9rem; }
+
+@media (max-width:800px) {
+  .nav { display:none; }
+  .menu-toggle { display:block; }
+  .ebook-detail { flex-direction:column; align-items:flex-start; }
+}
+document.addEventListener('DOMContentLoaded', () => {
+  document.getElementById('year').textContent = new Date().getFullYear();
+
+  const menuBtn = document.getElementById('menuToggle');
+  const nav = document.getElementById('nav');
+  menuBtn.addEventListener('click', () => {
+    nav.style.display = nav.style.display === 'flex' ? '' : 'flex';
+  });
+
+  // Gestion du formulaire
+  const form = document.getElementById('contactForm');
+  const status = document.getElementById('formStatus');
+  form.addEventListener('submit', async (e) => {
+    e.preventDefault();
+    status.textContent = 'Envoi…';
+    const data = new FormData(form);
+    try {
+      const resp = await fetch(form.action, { method: form.method, body: data, headers: { 'Accept': 'application/json' }});
+      if (resp.ok) {
+        status.textContent = 'Message envoyé ! Merci 😊';
+        form.reset();
+      } else {
+        status.textContent = 'Erreur lors de l’envoi, réessayez.';
+      }
+    } catch {
+      status.textContent = 'Erreur réseau.';
+    }
+  });
+});
